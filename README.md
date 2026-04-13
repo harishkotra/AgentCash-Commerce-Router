@@ -4,6 +4,8 @@
 
 A TypeScript app that turns API specs into machine-first storefronts, routes tasks across multiple providers (AgentCash, Tavily, Bright Data, OpenAI, Featherless), runs outreach campaigns, and sends proof-of-work emails from the agent.
 
+<img width="1778" height="2093" alt="AgentCash Commerce Router Demo" src="https://github.com/user-attachments/assets/30a16293-5492-4161-9918-9f195ae3c6a4" />
+
 ## Why This Exists
 
 Modern agentic commerce is not just about generating text. It needs:
