@@ -1,0 +1,24 @@
+{
+  "name": "agentcash-commerce-router",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "API Storefront Autopilot + Auto-Seller Loop with AgentCash-first commerce routing.",
+  "scripts": {
+    "build": "tsc -p tsconfig.json",
+    "start": "tsx src/index.ts run --specs examples/specs.json",
+    "dev": "tsx src/index.ts run --specs examples/specs.json --dry-run",
+    "ui": "tsx src/ui/server.ts",
+    "check": "tsc -p tsconfig.json --noEmit"
+  },
+  "dependencies": {
+    "commander": "^14.0.1",
+    "dotenv": "^17.2.3",
+    "zod": "^4.1.12"
+  },
+  "devDependencies": {
+    "@types/node": "^24.7.2",
+    "tsx": "^4.20.6",
+    "typescript": "^5.9.3"
+  }
+}

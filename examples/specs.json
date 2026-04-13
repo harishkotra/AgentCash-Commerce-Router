@@ -1,0 +1,23 @@
+{
+  "apis": [
+    {
+      "name": "Geo Insight API",
+      "openApiUrl": "https://petstore3.swagger.io/api/v3/openapi.json",
+      "origin": "https://stableenrich.dev"
+    },
+    {
+      "name": "Media Synthesis API",
+      "openApiUrl": "https://petstore.swagger.io/v2/swagger.json",
+      "origin": "https://stablestudio.dev"
+    },
+    {
+      "name": "Comms Automation API",
+      "openApiUrl": "https://api.apis.guru/v2/specs/github.com/1.1.4/openapi.json",
+      "origin": "https://stableemail.dev"
+    }
+  ],
+  "campaign": {
+    "goal": "Generate storefronts and outreach campaign for machine buyers",
+    "leadCount": 12
+  }
+}

@@ -1,0 +1,112 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Commerce Router Dashboard</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;700&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="./styles.css" />
+  </head>
+  <body>
+    <div class="bg-glow bg-glow-a"></div>
+    <div class="bg-glow bg-glow-b"></div>
+
+    <main class="layout">
+      <header class="hero panel">
+        <div>
+          <p class="badge">AgentCash Commerce Router</p>
+          <h1>Visual Ops Dashboard</h1>
+          <p class="sub">Run campaigns, inspect paid traces, and show proof of autonomous delivery.</p>
+        </div>
+        <div class="hero-meta mono" id="health">Checking API health...</div>
+      </header>
+
+      <section class="controls panel">
+        <h2>Run Campaign</h2>
+        <form id="run-form" class="form-grid">
+          <label>
+            Specs Path
+            <input name="specsPath" value="examples/specs.json" />
+          </label>
+          <label>
+            Recipient
+            <input name="recipient" value="shafu@merit.systems" />
+          </label>
+          <label>
+            Policy
+            <select name="policy">
+              <option value="quality">quality</option>
+              <option value="cost">cost</option>
+              <option value="speed">speed</option>
+            </select>
+          </label>
+          <label class="toggle">
+            <span>Dry Run</span>
+            <input type="checkbox" name="dryRun" />
+          </label>
+          <label class="toggle">
+            <span>Send Emails</span>
+            <input type="checkbox" name="sendEmails" />
+          </label>
+          <button id="run-btn" type="submit">Run Pipeline</button>
+        </form>
+        <p class="mono tiny" id="run-status"></p>
+      </section>
+
+      <section class="panel">
+        <h2>Live Timeline</h2>
+        <ul id="timeline-list" class="list timeline"></ul>
+      </section>
+
+      <section class="panel">
+        <h2>Latest Metrics</h2>
+        <div class="cards" id="metric-cards"></div>
+      </section>
+
+      <section class="panel split">
+        <div>
+          <h2>Assets</h2>
+          <ul id="asset-list" class="list"></ul>
+        </div>
+        <div>
+          <h2>Traces</h2>
+          <div class="trace-wrap">
+            <table id="trace-table">
+              <thead>
+                <tr>
+                  <th>Step</th>
+                  <th>Provider</th>
+                  <th>Cost</th>
+                  <th>Latency</th>
+                  <th>Status</th>
+                </tr>
+              </thead>
+              <tbody></tbody>
+            </table>
+          </div>
+        </div>
+      </section>
+
+      <section class="panel split">
+        <div>
+          <h2>Generated Artifacts</h2>
+          <ul id="artifact-list" class="list"></ul>
+        </div>
+        <div>
+          <h2>Storefront Preview</h2>
+          <select id="preview-select"></select>
+          <iframe id="preview-frame" title="Storefront preview"></iframe>
+        </div>
+      </section>
+
+      <section class="panel">
+        <h2>Run History</h2>
+        <ul id="run-list" class="list"></ul>
+      </section>
+    </main>
+
+    <script type="module" src="./app.js"></script>
+  </body>
+</html>
